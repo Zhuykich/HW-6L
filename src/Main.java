@@ -18,10 +18,10 @@ public class Main {
         }
         System.out.println();
         i--;
-        while (i >= 1) {
+        for (;i >= 1; i--) {
             System.out.print(i + " ");
-            i--;
         }
+        System.out.println();
 
         int population = 12_000_000;
         for (int y = 0; y <= 10; y++) {
@@ -64,12 +64,14 @@ public class Main {
             friday += 7;
         }
 
+        int startCount = 1825;
+        int endCount = 2125;
         int cometYear = 0;
         do {
             cometYear += 79;
-            if (cometYear >= 1825 && cometYear <= 2125){
+            if (cometYear >= startCount && cometYear <= endCount){
                 System.out.println(cometYear);
             }
-        } while (cometYear <= 2125);
+        } while (cometYear <= endCount);
     }
 }
